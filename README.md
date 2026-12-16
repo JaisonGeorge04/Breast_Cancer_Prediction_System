@@ -18,7 +18,7 @@ This system serves as a decision-support tool, highlighting potential malignancy
 
 **🛠️ Tech Stack**
 ----------------------------------------------------------
-**Category**            |         **Technology**         |
+ **Category**           |         **Technology**         |
   Language              |           Python               |
   ML Library            |           Scikit-learn         |
   Algorithm             |           Gradient Boosting    |
@@ -26,6 +26,7 @@ This system serves as a decision-support tool, highlighting potential malignancy
   Web Interface         |           Streamlit            |
   Cloud Storage         |           AWS S3               |
   Version Control       |           Git & GitHub         |
+  --------------------------------------------------------
 
 **🏗️ System Architecture**
 
