@@ -17,15 +17,15 @@ This system serves as a decision-support tool, highlighting potential malignancy
 🎯 𝑹𝒆𝒄𝒂𝒍𝒍-𝑭𝒐𝒄𝒖𝒔𝒆𝒅 𝑶𝒑𝒕𝒊𝒎𝒊𝒛𝒂𝒕𝒊𝒐𝒏 — Model performance is evaluated with particular attention to malignant-class recall to monitor false-negative predictions, critical for medical diagnosis use cases
 
 **🛠️ Tech Stack**
---------------------------------------------------
-**Category**            |         **Technology** 
-  Language              |           Python
-  ML Library            |           Scikit-learn
-  Algorithm             |           Gradient Boosting
-  Data Handling         |           Pandas, NumPy
-  Web Interface         |           Streamlit
-  Cloud Storage         |           AWS S3
-  Version Control       |           Git & GitHub
+----------------------------------------------------------
+**Category**            |         **Technology**         |
+  Language              |           Python               |
+  ML Library            |           Scikit-learn         |
+  Algorithm             |           Gradient Boosting    |
+  Data Handling         |           Pandas, NumPy        |
+  Web Interface         |           Streamlit            |
+  Cloud Storage         |           AWS S3               |
+  Version Control       |           Git & GitHub         |
 
 **🏗️ System Architecture**
 
