@@ -107,7 +107,7 @@ This script performs:
 •Feature scaling using Scikit-learn
 •Train/test split
 •Model training using Gradient Boosting
-•Evaluation using accuracy, precision, recall, and confusion matrix
+•Evaluation using accuracy, precision, recall, and a confusion matrix
 •Model serialization for deployment
  
 **📈 Future Enhancements**
