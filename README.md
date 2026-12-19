@@ -30,10 +30,10 @@ This system serves as a decision-support tool, highlighting potential malignancy
 
 **🏗️ System Architecture**
 
-┌──────────────┐     ┌───────────────┐       ┌─────────────────┐
+┌──────────────┐      ┌───────────────┐      ┌─────────────────┐
 │   Dataset    │────▶│  Preprocessing │────▶│  Gradient       |
 │  (Clinical   │     │  (Pandas,      │      │  Boosting Model │
-│   Features)  │     │   Scikit-learn)│      │  (Training)     │
+│   Features)  │     │  Scikit-learn) │      │  (Training)     │
 └──────────────┘     └───────────────┘       └────────┬────────┘
                                                       │
                                                       ▼
