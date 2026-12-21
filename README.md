@@ -88,7 +88,7 @@ bash streamlit run app.py
 
 The application will open in your browser at http://localhost:8501.
 
-Environment Variables (if loading model from AWS S3)
+Environment Variables (if loading a model from AWS S3)
 
 envAWS_ACCESS_KEY_ID=your_access_key
 AWS_SECRET_ACCESS_KEY=your_secret_key
